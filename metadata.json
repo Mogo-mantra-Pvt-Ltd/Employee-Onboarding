@@ -1,0 +1,6 @@
+{
+  "name": "Moriah Onboarding",
+  "description": "A comprehensive digital candidate onboarding portal containing a registration portal, document upload and verification, NDA signature pad, asset tracking, and interactive onboarding checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
